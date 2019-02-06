@@ -5,8 +5,10 @@ Una vez registrado se va a la pantalla principal donde dentro podemos ver entre 
 steam:
 ![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/paginaPSteam.PNG?raw=true)
 
+
 ps4:
 ![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/paginaPPs4.PNG?raw=true)
+
 
 xbox:
 ![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/paginaPXbox.PNG?raw=true)
