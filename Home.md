@@ -33,3 +33,8 @@ Tambien en la parte del usuario nos enseñara nuestra imagen, nombre y el correo
 
 Y esta es la estructura de la base de datos:
 
+![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/bdSteam.PNG?raw=true)
+
+![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/bdXbox.PNG?raw=true)
+
+![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/bdPs4.PNG?raw=true)
