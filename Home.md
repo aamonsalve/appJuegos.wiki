@@ -32,10 +32,15 @@ Otra ventana que tenemos disponibles es la parte del usuario, que la tenemos dis
 
 
 Ahora vamos a ver la estructura de la base de datos. La base de datos se clasifica en 3 tablas(steam, ps4 y xbox). En cada una de las diferentes tablas vamos a meter los oportunos datos. Aunque sean diferentes tablas con diferentes datos, van a tener los mismo campos:
+
   -Una foto: con formato String, la cual cogeremos el link de la foto deseada.
+
   -Un vídeo: con formato String, el cual vamos a coger un trailer del juego hablado. También cogeremos el link.
+
   -Campo descripcionP: con formato String, que sera la que tenga una breve resumen del juego y será la que salga en la pantalla principal.
+
   -Campo descripcionC que es la misma que la anterior pero es una descripcion mas completa.
+
   -Campo titulo que es el nombre del titulo del juego y usaremos también como String.
 
 ![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/bdSteam.PNG?raw=true)
