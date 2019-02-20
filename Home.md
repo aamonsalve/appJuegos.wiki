@@ -48,3 +48,6 @@ Ahora vamos a ver la estructura de la base de datos. La base de datos se clasifi
 ![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/bdXbox.PNG?raw=true)
 
 ![](https://github.com/aamonsalve/appJuegos/blob/master/fotosCapturas/bdPs4.PNG?raw=true)
+
+# PLAN DE PRUEBAS
+En este apartado lo que vamos a ver e un plan de pruebas realizado por Jesús Luceno, el cual saca los errores de la aplicación. También en ese archivo en el apartado de plan de pruebas regresión contesto lo que he solucionado y como lo he solucionado. Para ver dicho archivo pinchar [aquí].(https://github.com/aamonsalve/appJuegos/blob/master/plan_Pruebas/PlandepruebasProyectoIonic.pdf).
